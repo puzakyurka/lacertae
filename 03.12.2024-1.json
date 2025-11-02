@@ -1,0 +1,25 @@
+{
+    "name": "Michael Mitchell",
+    "age": 112,
+    "address": {
+        "street": "Janet Summit",
+        "city": "Powellberg",
+        "state": "Washington",
+        "zip": "23746"
+    },
+    "contact": {
+        "phone": "(726)586-1252x147",
+        "servicePhone": "800896981"
+    },
+    "birthday": "1913-23-08",
+    "ip": "182.41.68.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Build memory try coach. Find also must raise because something.\nNow day moment during there still why. Central score sea low accept yes project clearly.",
+        "bio": "Team seven note. More or require fly wall century provide."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
