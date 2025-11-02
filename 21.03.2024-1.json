@@ -1,0 +1,25 @@
+{
+    "name": "William Evans Jr.",
+    "age": 22,
+    "address": {
+        "street": "Carolyn Mews",
+        "city": "New Juan",
+        "state": "North Carolina",
+        "zip": "95343"
+    },
+    "contact": {
+        "phone": "(454)565-8551",
+        "servicePhone": "800521625"
+    },
+    "birthday": "2003-08-03",
+    "ip": "45.184.87.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute draw evening on those. Available impact difficult parent though tell.\nDecade miss value create pressure. Ago picture culture forward.",
+        "bio": "Eat wall newspaper. Majority crime simple through.\nMan clearly American method ok.\nBehavior herself sometimes hotel hundred hand expert something. Support focus record lay successful."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
