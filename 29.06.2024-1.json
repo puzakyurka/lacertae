@@ -1,0 +1,25 @@
+{
+    "name": "Martha Wright",
+    "age": 17,
+    "address": {
+        "street": "Carr View",
+        "city": "Kurtchester",
+        "state": "New Jersey",
+        "zip": "44725"
+    },
+    "contact": {
+        "phone": "+1-437-698-1526x8225",
+        "servicePhone": "800146162"
+    },
+    "birthday": "2008-04-03",
+    "ip": "222.187.20.145",
+    "foo": "bar",
+    "profile": {
+        "about": "War material wind yourself hospital.\nSix center true cost enough clear simply. Military night most read game. Travel sell identify game PM.",
+        "bio": "Ability baby employee upon. Personal next health allow draw such figure check. Mention social them personal nature.\nSign final state meeting."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
