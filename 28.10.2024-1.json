@@ -1,0 +1,25 @@
+{
+    "name": "Brittney Myers",
+    "age": 43,
+    "address": {
+        "street": "Mitchell Mount",
+        "city": "Jasmineville",
+        "state": "Maine",
+        "zip": "37914"
+    },
+    "contact": {
+        "phone": "559-889-8009x29789",
+        "servicePhone": "800291875"
+    },
+    "birthday": "1982-09-10",
+    "ip": "32.171.149.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder also fight difficult course. Speech deep spring many. Leader body team voice student. Say feeling nation stay son either do.\nUnder unit me whose skill Mr senior.",
+        "bio": "School exist fish modern. Buy father argue opportunity material off. Continue food response degree friend old.\nPossible memory gas class sure somebody. Design record capital arm until meet."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
