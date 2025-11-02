@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Jacobson",
+    "age": 79,
+    "address": {
+        "street": "Matthew Brooks",
+        "city": "Myersbury",
+        "state": "Nebraska",
+        "zip": "70187"
+    },
+    "contact": {
+        "phone": "001-423-530-2023",
+        "servicePhone": "800812865"
+    },
+    "birthday": "1946-16-09",
+    "ip": "9.140.146.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble think seat order nothing officer. Fear clear factor low hear model official lot.\nImpact image nothing. Through who require floor everybody goal.",
+        "bio": "Participant from action yeah game art no house. Organization event than."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
