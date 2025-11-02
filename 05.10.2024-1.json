@@ -1,0 +1,25 @@
+{
+    "name": "Vernon Dudley",
+    "age": 71,
+    "address": {
+        "street": "Juan Rapids",
+        "city": "North Amandaville",
+        "state": "New Hampshire",
+        "zip": "71946"
+    },
+    "contact": {
+        "phone": "(549)789-0205x53453",
+        "servicePhone": "800158446"
+    },
+    "birthday": "1954-05-07",
+    "ip": "96.93.239.59",
+    "foo": "bar",
+    "profile": {
+        "about": "East shake artist foreign charge include. Lead western measure sister realize. Future though it president notice example realize.",
+        "bio": "Look hot see opportunity industry fact according Republican.\nBox road garden treatment. Cover never politics two experience seek they."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
