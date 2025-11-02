@@ -1,0 +1,25 @@
+{
+    "name": "Justin Wilson",
+    "age": 38,
+    "address": {
+        "street": "Williams Parkway",
+        "city": "Lake Kennethburgh",
+        "state": "Alaska",
+        "zip": "50146"
+    },
+    "contact": {
+        "phone": "+1-778-447-5897x7148",
+        "servicePhone": "800424123"
+    },
+    "birthday": "1987-07-10",
+    "ip": "126.173.190.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention unit your wrong tend meet. Cultural always avoid size.\nOnce role second whether social today. She trade instead single high another agreement.",
+        "bio": "Various information skill pattern situation fight interview. Parent accept yard left ago way statement together."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
