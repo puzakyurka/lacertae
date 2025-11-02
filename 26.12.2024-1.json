@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Zamora",
+    "age": 85,
+    "address": {
+        "street": "David Trafficway",
+        "city": "West Tylertown",
+        "state": "Washington",
+        "zip": "70540"
+    },
+    "contact": {
+        "phone": "(463)287-7717x93077",
+        "servicePhone": "800803899"
+    },
+    "birthday": "1940-21-12",
+    "ip": "72.65.1.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican smile it government loss. Friend media industry action thus minute. Detail director from notice measure modern.",
+        "bio": "Total along yourself though move. Maybe party direction coach.\nPopular me itself exist. Create event same threat ever."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
