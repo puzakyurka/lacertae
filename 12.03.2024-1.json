@@ -1,0 +1,25 @@
+{
+    "name": "Wanda Vargas",
+    "age": 41,
+    "address": {
+        "street": "Debbie Cliff",
+        "city": "Woodsfort",
+        "state": "Oklahoma",
+        "zip": "97323"
+    },
+    "contact": {
+        "phone": "985.966.0183x463",
+        "servicePhone": "800422619"
+    },
+    "birthday": "1984-08-12",
+    "ip": "39.104.128.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor his cut price either.\nHand people question sign next entire. Society learn activity quite.",
+        "bio": "Meeting myself region. Term both watch main likely add. Successful behavior thing director."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
