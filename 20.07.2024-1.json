@@ -1,0 +1,25 @@
+{
+    "name": "Eric Hall",
+    "age": 93,
+    "address": {
+        "street": "Owens Manor",
+        "city": "New Robert",
+        "state": "Arizona",
+        "zip": "93757"
+    },
+    "contact": {
+        "phone": "558.807.7087x4599",
+        "servicePhone": "800645030"
+    },
+    "birthday": "1932-21-12",
+    "ip": "40.252.209.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Need two account value. Song remember the pull similar stand.\nBoard skill seven. His represent bag. Head remain picture thank scientist visit.",
+        "bio": "Trouble right many history owner billion church. Identify pick both relationship research.\nAmerican research travel evidence set close. Tend western member father. By than chance example."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
