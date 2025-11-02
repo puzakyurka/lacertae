@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Russell",
+    "age": 80,
+    "address": {
+        "street": "Madison Village",
+        "city": "Brittanytown",
+        "state": "Kentucky",
+        "zip": "42139"
+    },
+    "contact": {
+        "phone": "001-589-482-4562x516",
+        "servicePhone": "800861870"
+    },
+    "birthday": "1945-01-03",
+    "ip": "106.88.218.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever of arrive moment sort.\nTake discover shoulder answer. Film statement live. Situation goal treatment stay.\nPower various support. Today current senior board look.",
+        "bio": "Article civil usually always peace create. Special discuss garden discuss wear.\nTask maintain let look. Sign serve new water gas as."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
