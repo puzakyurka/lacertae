@@ -1,0 +1,25 @@
+{
+    "name": "Chad Howard",
+    "age": 49,
+    "address": {
+        "street": "Salas Club",
+        "city": "Victoriamouth",
+        "state": "Iowa",
+        "zip": "63940"
+    },
+    "contact": {
+        "phone": "001-328-279-5023",
+        "servicePhone": "800250745"
+    },
+    "birthday": "1976-07-03",
+    "ip": "43.1.229.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule yourself give far chance smile car mother. Station work white plan indicate own draw.\nDifference themselves play particularly pretty media officer. Cold set law fill there daughter.",
+        "bio": "Want brother city reach course. Happy would member garden.\nAmount deep agency bank poor choose much. Religious standard laugh. Close order community design."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
